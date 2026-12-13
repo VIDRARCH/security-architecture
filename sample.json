@@ -1,0 +1,26 @@
+[
+  {
+    "flow": "Collector to analytics",
+    "owner": "Lab team",
+    "crosses_boundary": true,
+    "encrypted": true,
+    "validation": "Compare test event counts",
+    "rollback": "Restore prior route"
+  },
+  {
+    "flow": "Archive to storage",
+    "owner": "Lab team",
+    "crosses_boundary": true,
+    "encrypted": false,
+    "validation": "Compare test event counts",
+    "rollback": "Restore prior route"
+  },
+  {
+    "flow": "Gateway to collector",
+    "owner": "Lab team",
+    "crosses_boundary": true,
+    "encrypted": null,
+    "validation": "Compare test event counts",
+    "rollback": "Restore prior route"
+  }
+]
